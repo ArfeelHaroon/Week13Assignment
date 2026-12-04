@@ -1,0 +1,10 @@
+Week13Assignment/
+|
+|-- css
+    |_ styles.css
+|- index.html
+|- about.html
+|- resources.html
+|
+|- images/
+|_README.md
