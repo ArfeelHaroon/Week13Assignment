@@ -1,10 +1,11 @@
 Week13Assignment/
-|
-|-- css
-    |_ styles.css
-|- index.html
-|- about.html
-|- resources.html
-|
-|- images/
-|_README.md
+├── index.html
+├── about.html
+├── resources.html
+├── websiteplan.txt
+├── sitemap.txt
+├── README.md
+├── css/
+│   └── styles.css
+└── images/
+    └── Images used on the website
